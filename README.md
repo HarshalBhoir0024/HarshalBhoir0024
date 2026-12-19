@@ -116,20 +116,38 @@ real-world projects.
 
 ## 👾 Pac-Man Contribution Graph
 
-<p align="center">
-  <picture>
-    <source
-      media="(prefers-color-scheme: dark)"
-      srcset="https://raw.githubusercontent.com/HarshalBhoir0024/HarshalBhoir0024/output/pacman-contribution-graph-dark.svg">
-    <source
-      media="(prefers-color-scheme: light)"
-      srcset="https://raw.githubusercontent.com/HarshalBhoir0024/HarshalBhoir0024/output/pacman-contribution-graph.svg">
-    <img
-      alt="Pac-Man Contribution Graph"
-      src="https://raw.githubusercontent.com/HarshalBhoir0024/HarshalBhoir0024/output/pacman-contribution-graph.svg"
-      width="100%">
-  </picture>
-</p>
+
+name: Generate Pacman Animation
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 */12 * * *"
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Generate Pacman Contribution Graph
+        uses: abozanona/pacman-contribution-graph@main
+        with:
+          github_user_name: HarshalBhoir0024
+
+      - name: Publish Pacman Graph
+        uses: crazy-max/ghaction-github-pages@v3.1.0
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
 ---
 
