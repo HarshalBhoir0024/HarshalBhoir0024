@@ -1,3 +1,4 @@
+
 <h1 align="center">Hi 👋, I'm Harshal Bhoir</h1>
 
 <h3 align="center">
@@ -5,11 +6,11 @@
 </h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?lines=Welcome+to+my+GitHub+Profile!;Aspiring+Data+Scientist;Python+Developer;Data+Analytics+Enthusiast;Building+AI+%26+ML+Projects&center=true&width=600&height=50">
+  <img src="https://readme-typing-svg.herokuapp.com/?lines=Welcome+to+my+GitHub+Profile!;Aspiring+Data+Scientist;Python+Developer;Data+Analytics+Enthusiast;Exploring+Artificial+Intelligence&center=true&width=600&height=50">
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=HarshalBhoir0024&label=Profile%20Views&color=blue&style=flat" alt="Profile Views"/>
+  <img src="https://komarev.com/ghpvc/?username=HarshalBhoir0024&label=Profile%20Views&color=blue&style=flat">
 </p>
 
 ---
@@ -18,15 +19,19 @@
 
 - 🎓 B.E. Information Technology Graduate (2025)
 - 🚀 Data Analyst Intern at YESS INFOTECH, Pune
-- 📊 Interested in Data Analytics, Data Science & Business Intelligence
+- 📊 Interested in Data Analytics and Business Intelligence
 - 🤖 Exploring Artificial Intelligence and Machine Learning
-- 💻 Passionate about Python Development and problem-solving
-- 📈 Experienced in building dashboards and analyzing datasets
+- 💻 Passionate about Python Development
+- 📈 Building dashboards and data-driven solutions
 - 📍 Pune, Maharashtra, India
 
-I enjoy transforming raw data into meaningful insights and building intelligent solutions using Python, SQL, Machine Learning and modern development technologies.
+I enjoy transforming raw data into meaningful insights
+and developing intelligent solutions using Python,
+SQL, Machine Learning and modern technologies.
 
-My goal is to continuously learn, build real-world projects and grow as a Data Scientist and AI/ML Developer.
+My goal is to become a skilled Data Scientist and
+AI/ML Developer by continuously learning and building
+real-world projects.
 
 ---
 
@@ -34,14 +39,12 @@ My goal is to continuously learn, build real-world projects and grow as a Data S
 
 | Project | Description | Technologies |
 |---|---|---|
-| 📊 Retail Business Analytics Dashboard | Business insights, sales and profit analysis | Excel, Power BI |
-| 👥 HR Analytics & Attrition Dashboard | Employee attrition and workforce analysis | Tableau, Excel |
-| 🛍️ Customer Shopping Behavior Analysis | Customer behavior and purchasing insights | Python, SQL, Power BI |
-| 🏠 House Price Prediction | Predicting house prices using ML algorithms | Python, Scikit-learn |
-| 📉 Customer Churn Prediction | Predicting customer churn using ML | Python, Pandas, ML |
-| 📩 SMS Spam Detection | Spam classification using machine learning | Python, NLP, ML |
-
-🚀 I focus on practical projects involving data cleaning, exploratory data analysis, visualization, predictive modeling and business intelligence.
+| 📊 Retail Business Analytics | Sales, profit and business insights | Excel, Power BI |
+| 👥 HR Analytics Dashboard | Employee attrition analysis | Tableau, Excel |
+| 🛍️ Customer Shopping Analysis | Customer purchasing behavior | Python, SQL, Power BI |
+| 🏠 House Price Prediction | Predicting house prices | Python, Scikit-learn |
+| 📉 Customer Churn Prediction | Customer churn classification | Python, ML |
+| 📩 SMS Spam Detection | Spam message classification | Python, NLP, ML |
 
 ---
 
@@ -50,31 +53,31 @@ My goal is to continuously learn, build real-world projects and grow as a Data S
 ### 💻 Programming Languages
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,java,sql"/>
+  <img src="https://skillicons.dev/icons?i=python,java,mysql">
 </p>
 
 ### 📊 Data Analytics & Visualization
 
 <p>
-  <img src="https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white">
+  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black">
+  <img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white">
 </p>
 
-### 🤖 AI, Machine Learning & Libraries
+### 🤖 Machine Learning & Libraries
 
 <p>
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white">
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white">
+  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white">
+  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white">
+  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge">
 </p>
 
 ### 🛠️ Tools & Development
 
 <p>
-  <img src="https://skillicons.dev/icons?i=mysql,git,github,vscode,flask,jupyter"/>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,flask,jupyter,mysql">
 </p>
 
 ---
@@ -85,22 +88,28 @@ My goal is to continuously learn, build real-world projects and grow as a Data S
 - Machine Learning Algorithms
 - Deep Learning and Neural Networks
 - Data Science Mathematics and Statistics
-- SQL and Advanced Database Concepts
-- Agentic AI and Generative AI
+- Advanced SQL and Database Management
+- Generative AI and Agentic AI
 - Flask Backend Development
 - Model Deployment and API Integration
 
 ---
 
-## 📊 GitHub Stats
+## 📊 GitHub Statistics
 
 <p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=HarshalBhoir0024&show_icons=true&theme=tokyonight&hide_border=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HarshalBhoir0024&layout=compact&theme=tokyonight&hide_border=true"/>
+  <img height="180em"
+    src="https://github-readme-stats.vercel.app/api?username=HarshalBhoir0024&show_icons=true&theme=tokyonight&hide_border=true">
+  <img height="180em"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=HarshalBhoir0024&layout=compact&theme=tokyonight&hide_border=true">
 </p>
 
+---
+
+## 🔥 GitHub Streak
+
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=HarshalBhoir0024&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+  <img src="https://streak-stats.demolab.com/?user=HarshalBhoir0024&theme=tokyonight&hide_border=true">
 </p>
 
 ---
@@ -109,9 +118,16 @@ My goal is to continuously learn, build real-world projects and grow as a Data S
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/HarshalBhoir0024/HarshalBhoir0024/output/pacman-contribution-graph-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/HarshalBhoir0024/HarshalBhoir0024/output/pacman-contribution-graph.svg">
-    <img alt="Pacman Contribution Graph" src="https://raw.githubusercontent.com/HarshalBhoir0024/HarshalBhoir0024/output/pacman-contribution-graph.svg">
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/HarshalBhoir0024/HarshalBhoir0024/output/pacman-contribution-graph-dark.svg">
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/HarshalBhoir0024/HarshalBhoir0024/output/pacman-contribution-graph.svg">
+    <img
+      alt="Pac-Man Contribution Graph"
+      src="https://raw.githubusercontent.com/HarshalBhoir0024/HarshalBhoir0024/output/pacman-contribution-graph.svg"
+      width="100%">
   </picture>
 </p>
 
@@ -120,7 +136,9 @@ My goal is to continuously learn, build real-world projects and grow as a Data S
 ## 📈 Contribution Activity
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=HarshalBhoir0024&theme=tokyo-night&hide_border=true" width="100%"/>
+  <img
+    src="https://github-readme-activity-graph.vercel.app/graph?username=HarshalBhoir0024&theme=tokyo-night&hide_border=true"
+    width="100%">
 </p>
 
 ---
@@ -129,10 +147,11 @@ My goal is to continuously learn, build real-world projects and grow as a Data S
 
 <p align="center">
   <a href="https://github.com/HarshalBhoir0024">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white">
   </a>
+
   <a href="https://linkedin.com/in/harshal-bhoir-7729a8237">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white">
   </a>
 </p>
 
@@ -141,17 +160,17 @@ My goal is to continuously learn, build real-world projects and grow as a Data S
 ## 🔥 Quick Facts
 
 - 😄 Pronouns: He/Him
-- 💡 Interest: Data Science, AI & Machine Learning
-- ⚡ Strength: Continuous learning and problem-solving
-- 🎯 Goal: Become a skilled Data Scientist and AI/ML Developer
+- 💡 Interest: Data Science and AI/ML
+- ⚡ Strength: Problem-solving and continuous learning
+- 🎯 Goal: Become a Data Scientist and AI/ML Developer
 - 💬 Motto: Learn. Build. Practice. Repeat.
 
 ---
 
 <h3 align="center">
-  ⭐ Thanks for visiting my GitHub profile!
+  ⭐ Thanks for visiting my GitHub Profile!
 </h3>
 
 <p align="center">
-  Let's connect, collaborate and build something amazing together! 🚀
+  Let's connect, collaborate and build something amazing! 🚀
 </p>
